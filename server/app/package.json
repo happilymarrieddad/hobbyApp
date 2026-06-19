@@ -15,7 +15,7 @@
     "express": "^4.15.4",
     "geocoder": "^0.2.3",
     "google-locations": "^0.2.0",
-    "http-proxy-middleware": "^0.17.4",
+    "http-proxy-middleware": "^3.0.7",
     "install": "^0.10.1",
     "moment-timezone": "^0.5.13",
     "mysql": "^2.14.1",

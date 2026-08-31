@@ -10,7 +10,7 @@
   "license": "ISC",
   "dependencies": {
     "async": "^2.5.0",
-    "axios": "^0.16.2",
+    "axios": "^0.33.0",
     "bcrypt": "^1.0.2",
     "express": "^4.15.4",
     "geocoder": "^0.2.3",
